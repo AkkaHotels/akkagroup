@@ -1,0 +1,21 @@
+:root {
+  --color-red: #e31e24;
+  --color-red-hover: #c4191f;
+  --color-dark: #1a1a1a;
+  --color-text: #2d2d2d;
+  --color-text-muted: #6b6b6b;
+  --color-border: #e8e8e8;
+  --color-white: #ffffff;
+  --color-bg: #ffffff;
+  --color-bg-muted: #f7f7f7;
+  --color-newsletter: #1c1412;
+  --font-family: "Montserrat", system-ui, -apple-system, sans-serif;
+  --page-heading: #1a1f2e;
+  --page-text: #64748b;
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-pill: 999px;
+  --shadow-card: 0 4px 24px rgba(0, 0, 0, 0.08);
+  --container: 1200px;
+}

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="../assets/images/projects/logo/akka-logo.svg" type="image/svg+xml">
+  <meta name="description" content="AKKA Group proje portföyü — inşaat, turizm ve perakende projeleri.">
+  <title>Projeler | AKKA GROUP</title>
+  <link rel="stylesheet" href="../css/main.css?v=3">
+  <link rel="stylesheet" href="../css/pages/projects.css">
+</head>
+<body class="projects-page" data-base=".." data-nav="projects">
+  <div id="site-header-root"></div>
+
+  <main class="projects-main">
+    <header class="projects-intro">
+      <h1 class="page-title">Portföyümüz</h1>
+      <p class="projects-intro__desc">
+        Peyzajları dönüştürdüğümüz ve simge yapılar inşa ettiğimiz geçmişimize göz atın. Lüks otellerden son teknoloji perakende merkezlerine.
+      </p>
+      <form class="projects-search" role="search" action="#" method="get">
+        <input type="search" id="projects-search" class="projects-search__input" placeholder="Proje ara..." aria-label="Proje ara">
+      </form>
+      <div class="projects-filters" role="tablist" aria-label="Proje filtreleri">
+        <button type="button" class="projects-filter projects-filter--active" data-filter="all" role="tab" aria-selected="true">Tüm Projeler</button>
+        <button type="button" class="projects-filter" data-filter="construction" role="tab" aria-selected="false">İnşaat</button>
+        <button type="button" class="projects-filter" data-filter="tourism" role="tab" aria-selected="false">Turizm</button>
+        <button type="button" class="projects-filter" data-filter="retail" role="tab" aria-selected="false">Perakende</button>
+      </div>
+    </header>
+
+    <section class="projects-grid" id="projects-grid" aria-label="Proje listesi">
+      <!-- Projeler js/projects.js tarafından yüklenir -->
+    </section>
+
+    <nav class="projects-pagination" id="projects-pagination" aria-label="Sayfalama" hidden>
+      <button type="button" class="projects-pagination__btn" id="pagination-prev" aria-label="Önceki sayfa" disabled>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+      </button>
+      <div id="pagination-numbers"></div>
+      <button type="button" class="projects-pagination__btn" id="pagination-next" aria-label="Sonraki sayfa">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+      </button>
+    </nav>
+  </main>
+
+  <section class="projects-cta">
+    <div class="projects-cta__inner">
+      <h2 class="projects-cta__title">Aklınızda bir proje mi var?</h2>
+      <p class="projects-cta__text">
+        Birlikte çalışalım ve olağanüstü bir şey inşa edelim. Uzman ekibimiz vizyonunuzu hayata geçirmeye hazır.
+      </p>
+      <a href="contact.html" class="projects-cta__btn">İletişime Geçin</a>
+    </div>
+  </section>
+
+  <script src="../js/projects-data.js?v=23"></script>
+  <script src="../js/site.js" defer></script>
+  <script src="../js/projects.js?v=20" defer></script>
+</body>
+</html>

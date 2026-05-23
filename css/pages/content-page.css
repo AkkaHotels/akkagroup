@@ -1,0 +1,46 @@
+/* Hakkımızda & Kalite */
+.content-page {
+  max-width: var(--container);
+  margin: 0 auto;
+  padding-bottom: 96px;
+  font-family: var(--font-family);
+  color: var(--page-text, #64748b);
+  background: var(--color-white);
+}
+
+.content-page__text {
+  font-family: var(--font-family);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.7;
+  color: var(--page-text, #64748b);
+  margin-bottom: 20px;
+  max-width: 900px;
+}
+
+.content-page__text--lead {
+  margin-bottom: 28px;
+}
+
+.content-page__block {
+  margin-top: 40px;
+  max-width: 900px;
+}
+
+.content-page__subheading {
+  font-family: var(--font-family);
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--page-heading, #1a1f2e);
+  margin: 18px 0 10px;
+}
+
+.content-page__block .content-page__text {
+  margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+  .content-page {
+    padding-bottom: 64px;
+  }
+}

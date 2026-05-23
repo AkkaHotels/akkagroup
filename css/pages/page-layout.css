@@ -1,0 +1,41 @@
+/* Tüm iç sayfalarda başlık aynı yükseklikte */
+:root {
+  --page-padding-top: 48px;
+  --page-padding-x: 48px;
+  --page-padding-bottom: 80px;
+}
+
+.page-title {
+  font-family: var(--font-family);
+  font-size: clamp(32px, 3.6vw, 40px);
+  font-weight: 800;
+  font-synthesis: none;
+  line-height: 1.15;
+  letter-spacing: 0.01em;
+  color: var(--page-heading, #1a1f2e);
+  text-align: left;
+  margin: 0 0 20px;
+}
+
+.content-page,
+.projects-main,
+.contact-hero,
+.project-detail {
+  padding-top: var(--page-padding-top);
+  padding-left: var(--page-padding-x);
+  padding-right: var(--page-padding-x);
+  box-sizing: border-box;
+}
+
+@media (max-width: 768px) {
+  :root {
+    --page-padding-top: 40px;
+    --page-padding-x: 24px;
+    --page-padding-bottom: 64px;
+  }
+
+  .page-title {
+    font-size: clamp(32px, 8vw, 40px);
+    margin-bottom: 24px;
+  }
+}
