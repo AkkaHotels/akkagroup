@@ -1,6 +1,6 @@
-@import url("fonts.css");
-@import url("variables.css");
-@import url("base.css");
-@import url("components.css");
-@import url("pages/page-layout.css");
-@import url("pages/content-page.css");
+@import url("fonts.css?v=2");
+@import url("variables.css?v=3");
+@import url("base.css?v=4");
+@import url("components.css?v=12");
+@import url("pages/page-layout.css?v=2");
+@import url("pages/content-page.css?v=8");

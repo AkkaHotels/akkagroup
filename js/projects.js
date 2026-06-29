@@ -148,6 +148,17 @@
     }
   }
 
+  function applySearchFromUrl() {
+    const params = new URLSearchParams(window.location.search);
+    const q = params.get("q");
+    if (!q) return false;
+
+    window.location.replace(
+      `${prefix}pages/search.html?q=${encodeURIComponent(q)}`
+    );
+    return true;
+  }
+
   function initSearch() {
     if (!searchInput) return;
 
@@ -155,7 +166,9 @@
     if (form) {
       form.addEventListener("submit", (e) => {
         e.preventDefault();
-        applyVisibility();
+        const q = searchInput.value.trim();
+        if (!q) return;
+        window.location.href = `${prefix}pages/search.html?q=${encodeURIComponent(q)}`;
       });
     }
 
@@ -189,6 +202,7 @@
       initFilters();
       initSearch();
       applyFilterFromUrl();
+      if (applySearchFromUrl()) return;
       applyVisibility();
     })
     .catch(() => {

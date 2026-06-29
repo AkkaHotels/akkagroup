@@ -6,7 +6,7 @@
   <link rel="icon" href="../assets/images/projects/logo/akka-logo.svg" type="image/svg+xml">
   <meta name="description" content="AKKA Group proje portföyü — inşaat, turizm ve perakende projeleri.">
   <title>Projeler | AKKA GROUP</title>
-  <link rel="stylesheet" href="../css/main.css?v=3">
+  <link rel="stylesheet" href="../css/main.css?v=9">
   <link rel="stylesheet" href="../css/pages/projects.css">
 </head>
 <body class="projects-page" data-base=".." data-nav="projects">
@@ -28,6 +28,12 @@
         <button type="button" class="projects-filter" data-filter="retail" role="tab" aria-selected="false">Perakende</button>
       </div>
     </header>
+
+    <section class="projects-map" aria-labelledby="projects-map-title">
+      <h2 class="projects-map__title" id="projects-map-title">Yatırım Haritamız</h2>
+      <p class="projects-map__desc">Türkiye genelinde gerçekleştirdiğimiz projeleri harita üzerinde inceleyebilirsiniz.</p>
+      <div class="projects-map__stage" id="projects-map-root" aria-busy="true"></div>
+    </section>
 
     <section class="projects-grid" id="projects-grid" aria-label="Proje listesi">
       <!-- Projeler js/projects.js tarafından yüklenir -->
@@ -55,7 +61,10 @@
   </section>
 
   <script src="../js/projects-data.js?v=23"></script>
-  <script src="../js/site.js" defer></script>
-  <script src="../js/projects.js?v=20" defer></script>
+  <script src="../js/project-locations-data.js?v=4"></script>
+  <script src="../js/turkey-map-svg.js?v=1"></script>
+  <script src="../js/site.js?v=15" defer></script>
+  <script src="../js/projects-map.js?v=8" defer></script>
+  <script src="../js/projects.js?v=22" defer></script>
 </body>
 </html>

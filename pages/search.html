@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="../assets/images/projects/logo/akka-logo.svg" type="image/svg+xml">
+  <meta name="description" content="AKKA Group site araması — projeler ve sayfalar.">
+  <title>Arama | AKKA GROUP</title>
+  <link rel="stylesheet" href="../css/main.css?v=9">
+  <link rel="stylesheet" href="../css/pages/search.css">
+</head>
+<body data-base=".." data-nav="">
+  <div id="site-header-root"></div>
+
+  <main class="search-page">
+    <h1 class="page-title">Arama Sonuçları</h1>
+
+    <form class="search-page__form" role="search" action="search.html" method="get">
+      <input
+        type="search"
+        name="q"
+        id="search-page-input"
+        class="search-page__input"
+        placeholder="Kelime veya proje adı yazın..."
+        aria-label="Arama"
+        autocomplete="off"
+      >
+      <button type="submit" class="search-page__submit">Ara</button>
+    </form>
+
+    <p class="search-page__summary" id="search-summary" hidden></p>
+    <ol class="search-results" id="search-results" aria-live="polite"></ol>
+    <p class="search-page__empty" id="search-empty" hidden>Aramanızla eşleşen sonuç bulunamadı.</p>
+  </main>
+
+  <div id="site-footer-root"></div>
+  <script src="../js/projects-data.js?v=23"></script>
+  <script src="../js/search-index.js?v=1"></script>
+  <script src="../js/site.js?v=15" defer></script>
+  <script src="../js/search.js?v=1" defer></script>
+</body>
+</html>

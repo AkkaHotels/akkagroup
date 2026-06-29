@@ -29,7 +29,7 @@
 }
 
 .project-detail__category {
-  font-family: "Playfair Display", Georgia, serif;
+  font-family: var(--font-family);
   font-size: 20px;
   font-weight: 600;
   color: var(--pd-navy);
@@ -90,7 +90,7 @@
 }
 
 .project-detail__project-title {
-  font-family: "Playfair Display", Georgia, serif;
+  font-family: var(--font-family);
   font-size: clamp(22px, 2.5vw, 28px);
   font-weight: 600;
   color: var(--pd-navy);

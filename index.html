@@ -6,139 +6,278 @@
   <link rel="icon" href="assets/images/projects/logo/akka-logo.svg" type="image/svg+xml">
   <meta name="description" content="AKKA Group — İnşaat, turizm ve perakende sektörlerinde 45 yılı aşkın deneyim.">
   <title>AKKA GROUP | Anasayfa</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/main.css">
-  <link rel="stylesheet" href="css/home.css?v=14">
+  <link rel="stylesheet" href="css/main.css?v=10">
+  <link rel="stylesheet" href="css/home.css?v=52">
 </head>
 <body class="home-page" data-base="" data-nav="home">
+  <canvas id="home-bg-canvas" class="home-bg-canvas" aria-hidden="true"></canvas>
   <div id="site-header-root"></div>
 
   <main>
-    <section class="home-hero-acc" aria-label="Sektörlerimiz">
-      <div class="home-hero-acc__track" id="hero-acc-track">
-        <article class="home-hero-acc__panel" data-sector="construction">
-          <div class="home-hero-acc__bg" style="background-image: url('assets/images/projects/arti-tarabya/artitarabya.webp');" role="img" aria-label="İnşaat projesi"></div>
-          <div class="home-hero-acc__shade" aria-hidden="true"></div>
-          <span class="home-hero-acc__tag">İnşaat</span>
-          <div class="home-hero-acc__detail">
-            <h2 class="home-hero-acc__title">İnşaat</h2>
-            <p class="home-hero-acc__desc">Konut, ticari ve altyapı projelerinde 45 yılı aşkın deneyim.</p>
-            <a href="pages/projects.html?filter=construction" class="home-hero-acc__btn">İncele</a>
-          </div>
-        </article>
+    <div class="home-showcase">
+      <div class="home-showcase__ambient" aria-hidden="true">
+        <div class="home-falcon-shape">
+          <span class="home-falcon-shape__circle home-falcon-shape__circle--1"></span>
+          <span class="home-falcon-shape__circle home-falcon-shape__circle--2"></span>
+          <span class="home-falcon-shape__circle home-falcon-shape__circle--3"></span>
+        </div>
+        <div class="home-showcase__grid-lines"></div>
+        <img class="home-showcase__deco home-showcase__deco--half" src="assets/images/bg/half-circle.png" alt="">
+        <img class="home-showcase__deco home-showcase__deco--corner-1" src="assets/images/bg/corner-1.png" alt="">
+        <img class="home-showcase__deco home-showcase__deco--corner-3" src="assets/images/bg/corner-3.png" alt="">
+      </div>
 
-        <article class="home-hero-acc__panel" data-sector="tourism">
-          <div class="home-hero-acc__bg" style="background-image: url('assets/images/projects/akka-antedon/1.jpg');" role="img" aria-label="Akka Hotels Antedon — Turizm"></div>
-          <div class="home-hero-acc__shade" aria-hidden="true"></div>
-          <span class="home-hero-acc__tag">Turizm</span>
-          <div class="home-hero-acc__detail">
-            <h2 class="home-hero-acc__title">Turizm</h2>
-            <p class="home-hero-acc__desc">Otel ve turizm yatırımlarında dünya standartlarında tesisler.</p>
-            <a href="pages/projects.html?filter=tourism" class="home-hero-acc__btn">İncele</a>
+    <section class="home-hero" aria-label="AKKA Group">
+      <div class="home-hero__grid">
+        <div class="home-hero__copy">
+          <p class="home-hero__eyebrow">AKKA Group · 1978'den Bugüne</p>
+          <h1 class="home-hero__title">Köklerimizden Güç.<br><span class="home-hero__title-accent">Geleceğe Vizyon.</span></h1>
+          <p class="home-hero__sectors">İnşaat · Turizm · Perakende</p>
+          <p class="home-hero__desc">1978'den bu yana inşaat, turizm ve perakende alanlarında güvenilir yatırımlarla kalıcı değer üretiyoruz.</p>
+          <div class="home-hero__actions">
+            <a href="pages/about.html" class="home-hero__btn home-hero__btn--primary">Hakkımızda</a>
+            <a href="pages/projects.html" class="home-hero__btn home-hero__btn--ghost">Projelerimiz</a>
           </div>
-        </article>
+        </div>
 
-        <article class="home-hero-acc__panel" data-sector="retail">
-          <div class="home-hero-acc__bg" style="background-image: url('assets/images/projects/akkapark/Gemini_Generated_Image_5373r25373r25373.png');" role="img" aria-label="Akkapark — Perakende"></div>
-          <div class="home-hero-acc__shade" aria-hidden="true"></div>
-          <span class="home-hero-acc__tag">Perakende</span>
-          <div class="home-hero-acc__detail">
-            <h2 class="home-hero-acc__title">Perakende</h2>
-            <p class="home-hero-acc__desc">Modern perakende ve karma kullanım projeleri.</p>
-            <a href="pages/projects.html?filter=retail" class="home-hero-acc__btn">İncele</a>
-          </div>
-        </article>
+        <div class="home-strips" id="sektorler">
+          <a href="pages/projects.html?filter=construction" class="home-strip home-strip--construction">
+            <div class="home-strip__bg" style="background-image: url('assets/images/sectors/insaat.jpg?v=2');"></div>
+            <div class="home-strip__shade" aria-hidden="true"></div>
+            <span class="home-strip__label"><span class="home-strip__num">01</span> İNŞAAT</span>
+          </a>
+
+          <a href="pages/projects.html?filter=tourism" class="home-strip home-strip--tourism">
+            <div class="home-strip__bg" style="background-image: url('assets/images/sectors/turizm.jpg?v=2');"></div>
+            <div class="home-strip__shade" aria-hidden="true"></div>
+            <span class="home-strip__label"><span class="home-strip__num">02</span> TURİZM</span>
+          </a>
+
+          <a href="pages/projects.html?filter=retail" class="home-strip home-strip--retail">
+            <div class="home-strip__bg" style="background-image: url('assets/images/sectors/perakende.jpg?v=5');"></div>
+            <div class="home-strip__shade" aria-hidden="true"></div>
+            <span class="home-strip__label"><span class="home-strip__num">03</span> PERAKENDE</span>
+          </a>
+        </div>
       </div>
     </section>
 
     <section class="home-stats" aria-label="İstatistikler">
       <div class="home-stats__inner">
         <div class="home-stats__item">
-          <div class="home-stats__number">45+</div>
-          <div class="home-stats__label">Yıllık Deneyim</div>
+          <span class="home-stats__icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 15l-2 5L9 15H3l4-3-1-5 6 4 6-4-1 5 4 3h-6l-1 5-2-5z"/></svg>
+          </span>
+          <div class="home-stats__text">
+            <div class="home-stats__number">45+</div>
+            <div class="home-stats__label">Yıllık Deneyim</div>
+          </div>
         </div>
         <div class="home-stats__item">
-          <div class="home-stats__number">250+</div>
-          <div class="home-stats__label">Tamamlanan Proje</div>
+          <span class="home-stats__icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 21h18M6 21V9l6-4 6 4v12M9 21v-4h6v4"/></svg>
+          </span>
+          <div class="home-stats__text">
+            <div class="home-stats__number">250+</div>
+            <div class="home-stats__label">Tamamlanan Proje</div>
+          </div>
         </div>
         <div class="home-stats__item">
-          <div class="home-stats__number">10k+</div>
-          <div class="home-stats__label">Mutlu Müşteri</div>
+          <span class="home-stats__icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+          </span>
+          <div class="home-stats__text">
+            <div class="home-stats__number">10k+</div>
+            <div class="home-stats__label">Mutlu Müşteri</div>
+          </div>
         </div>
         <div class="home-stats__item">
-          <div class="home-stats__number">500+</div>
-          <div class="home-stats__label">Uzman Personel</div>
+          <span class="home-stats__icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 21v-2a4 4 0 00-4-4H6a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+          </span>
+          <div class="home-stats__text">
+            <div class="home-stats__number">500+</div>
+            <div class="home-stats__label">Uzman Personel</div>
+          </div>
+        </div>
+      </div>
+    </section>
+    </div>
+
+    <section class="home-about" aria-labelledby="home-about-title">
+      <div class="home-about__inner home-about__inner--media">
+        <div class="home-about__media">
+          <img src="assets/images/home/about-resort.jpg?v=1" alt="AKKA Group turizm yatırımları" loading="lazy" width="560" height="420">
+        </div>
+        <div class="home-about__content">
+          <p class="home-section__eyebrow">AKKA Group</p>
+          <h2 class="home-section__title" id="home-about-title">1978'den Bugüne Güvenilir Yatırımlar</h2>
+          <p class="home-about__text">
+            AKKA Group, 1978 yılından bugüne İnşaat, Mimarlık, Turizm, Gıda, Perakende ve Mühendislik alanlarında faaliyet gösteren bir şirketler grubudur. Yönetim Kurulu Başkanı SN. Celal KAHRAMAN tarafından kurulan grubumuz, Türkiye'nin dört bir yanında sürdürülebilir yatırımlar gerçekleştirmektedir.
+          </p>
+          <p class="home-about__text">
+            Dünyadaki ve Türkiye'deki değişimleri yakından izleyen AKKA Group; dinamik yapısı, genç ve nitelikli çalışanları ile inşaat, turizm ve perakende sektörlerinde kazanılan tecrübeyi yeni projelere taşımaktadır.
+          </p>
+          <a href="pages/about.html" class="home-link-btn">Detay →</a>
         </div>
       </div>
     </section>
 
-    <section class="home-sectors" id="sektorler">
+    <section class="home-sustain" aria-labelledby="home-sustain-title">
+      <div class="home-sustain__card">
+        <div class="home-sustain__copy">
+          <p class="home-section__eyebrow">Kalite Anlayışı</p>
+          <h2 class="home-section__title" id="home-sustain-title">Sürdürülebilirlik</h2>
+          <p class="home-sustain__text">
+            Çevresel, toplumsal ve ekonomik alanlarda sürdürülebilirlik ilkelerine bağlı kalarak tüm faaliyetlerimizde kalite ve sorumluluğu önceliklendiriyoruz.
+          </p>
+          <a href="pages/quality.html" class="home-link-btn">Detay →</a>
+        </div>
+        <div class="home-sustain__visual" aria-hidden="true">
+          <img src="assets/images/sectors/turizm.jpg?v=2" alt="" loading="lazy" width="480" height="320">
+        </div>
+      </div>
+    </section>
+
+    <section class="home-sectors" aria-labelledby="home-sectors-title">
       <div class="home-sectors__header">
         <div>
-          <p class="home-sectors__eyebrow">Uzmanlık Alanlarımız</p>
-          <h2 class="home-sectors__title">Faaliyet Gösterdiğimiz Sektörler</h2>
+          <p class="home-section__eyebrow">Sektörlerimiz</p>
+          <h2 class="home-section__title" id="home-sectors-title">Faaliyet Alanlarımız</h2>
         </div>
         <p class="home-sectors__desc">
-          Global standartlarda hizmet anlayışımızla inşaat, turizm ve perakende sektörlerinde sürdürülebilir değer yaratıyoruz.
+          Çeşitliliğiyle sektördeki liderliğini sürdüren, yenilikçi ve büyüme odaklı bir kuruluş olarak inşaat, turizm ve perakende alanlarında yatırımlarımıza yön veriyoruz.
         </p>
       </div>
-
+      <p class="home-sectors__all">
+        <a href="pages/sectors.html" class="home-link-btn">Tüm Sektörler →</a>
+      </p>
       <div class="home-sectors__grid">
         <article class="sector-card">
           <div class="sector-card__image-wrap">
-            <img src="assets/images/projects/arti-tarabya/artitarabya.webp" alt="Artı Tarabya — İnşaat" class="sector-card__image" width="400" height="220">
+            <img class="sector-card__image" src="assets/images/sectors/insaat.jpg?v=2" alt="İnşaat sektörü" loading="lazy" width="400" height="240">
           </div>
           <div class="sector-card__body">
             <div class="sector-card__head">
-              <div class="sector-card__icon" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/></svg>
-              </div>
+              <span class="sector-card__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/></svg>
+              </span>
               <h3 class="sector-card__title">İnşaat</h3>
             </div>
-            <p class="sector-card__text">
-              Konut, ticari ve altyapı projelerinde mühendislik ve mimari mükemmelliği bir araya getiriyoruz.
-            </p>
-            <a href="pages/projects.html?filter=construction" class="sector-card__link">Detaylı İncele →</a>
+            <p class="sector-card__text">Konut, ticari yapılar ve altyapı projelerinde 45 yılı aşkın deneyim. Modern yaşam alanları ve kaliteli projeler üretiyoruz.</p>
+            <a href="pages/projects.html?filter=construction" class="sector-card__link">Projeleri Gör →</a>
           </div>
         </article>
-
         <article class="sector-card">
           <div class="sector-card__image-wrap">
-            <img src="assets/images/projects/akka-antedon/1.jpg" alt="Akka Hotels Antedon — Turizm" class="sector-card__image" width="400" height="220">
+            <img class="sector-card__image" src="assets/images/sectors/turizm.jpg?v=2" alt="Turizm sektörü" loading="lazy" width="400" height="240">
           </div>
           <div class="sector-card__body">
             <div class="sector-card__head">
-              <div class="sector-card__icon" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M6 21V9l6-4 6 4v12M9 21v-4h6v4"/></svg>
-              </div>
+              <span class="sector-card__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M3 21h18M6 21V9l6-4 6 4v12M9 21v-4h6v4"/></svg>
+              </span>
               <h3 class="sector-card__title">Turizm</h3>
             </div>
-            <p class="sector-card__text">
-              Otel ve turizm yatırımlarında misafir memnuniyetini ön planda tutan dünya standartlarında tesisler.
-            </p>
-            <a href="pages/projects.html?filter=tourism" class="sector-card__link">Detaylı İncele →</a>
+            <p class="sector-card__text">5 yıldızlı otellerden butik tesislere kadar dünya standartlarında konaklama deneyimleri sunuyoruz.</p>
+            <a href="pages/projects.html?filter=tourism" class="sector-card__link">Projeleri Gör →</a>
           </div>
         </article>
-
-        <article class="sector-card">
+        <article class="sector-card sector-card--retail">
           <div class="sector-card__image-wrap">
-            <img src="assets/images/projects/akkapark/Gemini_Generated_Image_5373r25373r25373.png" alt="Akkapark — Perakende" class="sector-card__image" width="400" height="220">
+            <img class="sector-card__image" src="assets/images/sectors/perakende-page.jpg?v=2" alt="Giyim ve perakende sektörü" loading="lazy" width="400" height="240">
           </div>
           <div class="sector-card__body">
             <div class="sector-card__head">
-              <div class="sector-card__icon" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4zM3 6h18M16 10a4 4 0 01-8 0"/></svg>
-              </div>
-              <h3 class="sector-card__title">Perakende</h3>
+              <span class="sector-card__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M6.5 3h11L20 7H4l2.5-4z"/><path d="M4 7l2 14h12l2-14"/><path d="M9 11v6M15 11v6"/></svg>
+              </span>
+              <h3 class="sector-card__title">Perakende · Giyim</h3>
             </div>
-            <p class="sector-card__text">
-              Modern perakende konseptleriyle tüketiciye değer katan mağaza ve dağıtım ağları yönetiyoruz.
-            </p>
-            <a href="pages/projects.html?filter=retail" class="sector-card__link">Detaylı İncele →</a>
+            <p class="sector-card__text">Giyim ve moda perakendesinde güçlü marka portföyümüzle mağazacılık ve satış operasyonları yürütüyoruz.</p>
+            <a href="pages/projects.html?filter=retail" class="sector-card__link">Projeleri Gör →</a>
           </div>
         </article>
+      </div>
+    </section>
+
+    <section class="home-vision" aria-labelledby="home-vision-title">
+      <div class="home-vision__inner">
+        <div class="home-vision__copy">
+          <h2 class="home-vision__title" id="home-vision-title">Yenilikçi Vizyon, Sürdürülebilir Başarı</h2>
+          <p class="home-vision__desc">Her adımda kaliteli hizmet sunuyoruz. Türkiye'nin geleceğini birlikte inşa ediyoruz.</p>
+        </div>
+        <div class="home-vision__media" aria-hidden="true">
+          <img src="assets/images/home/vision-resort.jpg?v=1" alt="" loading="lazy" width="520" height="340">
+        </div>
+      </div>
+    </section>
+
+    <section class="home-projects" aria-labelledby="home-projects-title">
+      <div class="home-projects__head">
+        <div>
+          <p class="home-section__eyebrow">Projelerimiz</p>
+          <h2 class="home-section__title" id="home-projects-title">Öne Çıkan Yatırımlar</h2>
+        </div>
+        <a href="pages/projects.html" class="home-link-btn">Tüm Projeler →</a>
+      </div>
+      <div class="home-projects__grid">
+        <a href="pages/project.html?slug=akka-antedon" class="home-project-card">
+          <div class="home-project-card__img" style="background-image: url('assets/images/sectors/turizm.jpg?v=2');"></div>
+          <div class="home-project-card__body">
+            <span class="home-project-card__tag">Turizm</span>
+            <h3 class="home-project-card__title">Akka Hotels Antedon 5*</h3>
+            <p class="home-project-card__desc">Beldibi'nde 500 odalı 5 yıldızlı otel — 8,5 ayda tamamlanan AKKA İnşaat projesi.</p>
+          </div>
+        </a>
+        <a href="pages/project.html?slug=arti-tarabya" class="home-project-card">
+          <div class="home-project-card__img" style="background-image: url('assets/images/sectors/insaat.jpg?v=2');"></div>
+          <div class="home-project-card__body">
+            <span class="home-project-card__tag">İnşaat</span>
+            <h3 class="home-project-card__title">Artı Tarabya</h3>
+            <p class="home-project-card__desc">İstanbul'un prestijli bölgelerinden Tarabya'da modern konut ve yaşam projesi.</p>
+          </div>
+        </a>
+        <a href="pages/project.html?slug=akkapark" class="home-project-card home-project-card--retail">
+          <div class="home-project-card__img" style="background-image: url('assets/images/sectors/perakende-page.jpg?v=2');"></div>
+          <div class="home-project-card__body">
+            <span class="home-project-card__tag">Perakende</span>
+            <h3 class="home-project-card__title">Akkapark</h3>
+            <p class="home-project-card__desc">Antalya-Lara'da butik alışveriş merkezi — 86 birim, 19.500 m² kapalı alan.</p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section class="home-values" aria-labelledby="home-values-title">
+      <p class="home-section__eyebrow home-section__eyebrow--center">Kurumsal</p>
+      <h2 class="home-section__title home-section__title--center" id="home-values-title">Misyon, Vizyon ve Değerlerimiz</h2>
+      <div class="home-values__grid">
+        <article class="home-value-card">
+          <span class="home-value-card__num">01</span>
+          <h3 class="home-value-card__title">Misyon</h3>
+          <p class="home-value-card__text">Hizmet kalitemiz, yenilikçi ve yaratıcı yaklaşımımız ile tercih edilen kurum olmak.</p>
+        </article>
+        <article class="home-value-card">
+          <span class="home-value-card__num">02</span>
+          <h3 class="home-value-card__title">Vizyon</h3>
+          <p class="home-value-card__text">İnşaat, turizm ve perakende sektörlerinde sürdürülebilir büyüme ile lider yatırım grubu olmak.</p>
+        </article>
+        <article class="home-value-card">
+          <span class="home-value-card__num">03</span>
+          <h3 class="home-value-card__title">Değer</h3>
+          <p class="home-value-card__text">Yenilikçi yaklaşımlarımızla işimize ve paydaşlarımıza değer katar; sürekli gelişmeyi ilke ediniriz.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="home-cta" aria-label="İletişim çağrısı">
+      <div class="home-cta__inner">
+        <div>
+          <h2 class="home-cta__title">Birlikte Değer Üretelim</h2>
+          <p class="home-cta__desc">Yeni yatırım fırsatları, iş birlikleri veya kurumsal işleriniz için ekibimizle iletişime geçin.</p>
+        </div>
+        <a href="pages/contact.html" class="home-cta__btn">Bize Ulaşın</a>
       </div>
     </section>
 
@@ -192,8 +331,8 @@
   <div id="newsletter-modal" class="newsletter-modal" hidden></div>
 
   <script src="js/config.js"></script>
-  <script src="js/site.js" defer></script>
-  <script src="js/home-hero.js?v=2" defer></script>
+  <script src="js/site.js?v=16" defer></script>
   <script src="js/newsletter.js?v=4" defer></script>
+  <script src="js/home-bg.js?v=3" defer></script>
 </body>
 </html>

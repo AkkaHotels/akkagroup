@@ -27,6 +27,35 @@
   max-width: 900px;
 }
 
+.content-page__block--first {
+  margin-top: 0;
+}
+
+.content-page__link {
+  color: var(--color-red);
+  font-weight: 600;
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+
+.content-page__link:hover {
+  opacity: 0.85;
+  text-decoration: underline;
+}
+
+.content-page__link--dark {
+  color: var(--page-heading, #1a1f2e);
+}
+
+.content-page__link--dark:hover {
+  color: var(--page-heading, #1a1f2e);
+  opacity: 0.75;
+}
+
+.content-page__list--policy li strong {
+  color: var(--page-heading, #1a1f2e);
+}
+
 .content-page__subheading {
   font-family: var(--font-family);
   font-size: 18px;
@@ -37,6 +66,95 @@
 
 .content-page__block .content-page__text {
   margin-bottom: 0;
+}
+
+.content-page__value {
+  margin-top: 28px;
+}
+
+.content-page__value:first-of-type {
+  margin-top: 16px;
+}
+
+.content-page__value-title {
+  font-family: var(--font-family);
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--page-heading, #1a1f2e);
+  margin: 0 0 8px;
+}
+
+.content-page__list {
+  margin: 0 0 24px;
+  padding: 0 0 0 22px;
+  max-width: 900px;
+  font-family: var(--font-family);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.75;
+  color: var(--page-text, #64748b);
+}
+
+.content-page__list li {
+  margin-bottom: 12px;
+}
+
+.content-page__list li:last-child {
+  margin-bottom: 0;
+}
+
+.content-page__commitment {
+  font-weight: 700;
+  color: var(--page-heading, #1a1f2e);
+  margin-bottom: 0;
+}
+
+.content-page__clause {
+  margin-top: 24px;
+}
+
+.content-page__clause-title {
+  font-family: var(--font-family);
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--page-heading, #1a1f2e);
+  margin: 0 0 8px;
+}
+
+.content-page__contact {
+  padding: 20px 24px;
+  background: #f8fafc;
+  border-radius: 12px;
+  border: 1px solid var(--color-border);
+  max-width: 900px;
+}
+
+.content-page__contact p {
+  margin: 0 0 16px;
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--page-text, #64748b);
+}
+
+.content-page__contact p:last-child {
+  margin-bottom: 0;
+}
+
+.content-page__eyebrow {
+  margin: -8px 0 24px;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--page-heading, #1a1f2e);
+}
+
+.content-page__list--ordered {
+  list-style: decimal;
+  padding-left: 28px;
+}
+
+.content-page__list--ordered[type="a"] {
+  list-style: lower-alpha;
 }
 
 @media (max-width: 768px) {
